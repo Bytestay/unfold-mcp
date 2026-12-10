@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.11](https://github.com/Bytestay/unfold-mcp/compare/bytestay-unfold-mcp-v0.2.10...bytestay-unfold-mcp-v0.2.11) (2026-12-10)
+
+
+### Documentation
+
+* add a demo screenshot under the README title ([#22](https://github.com/Bytestay/unfold-mcp/issues/22)) ([a577dfe](https://github.com/Bytestay/unfold-mcp/commit/a577dfe20c1fb84bcbf25ca503cc6cf06b10352b))
+
 ## [0.2.10](https://github.com/Bytestay/unfold-mcp/compare/bytestay-unfold-mcp-v0.2.9...bytestay-unfold-mcp-v0.2.10) (2026-11-23)
 
 
