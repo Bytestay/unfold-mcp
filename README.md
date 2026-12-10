@@ -11,6 +11,8 @@
 [![Glama](https://glama.ai/mcp/servers/Bytestay/unfold-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Bytestay/unfold-mcp)
 [![Unfold MCP server](https://mcprush.com/badge/bytestay-unfold-mcp/card.svg)](https://mcprush.com/to/bytestay-unfold-mcp?ref=badge)
 
+![Claude Code calls Unfold on a Word invoice and shows the Markdown it returns, with the table intact](https://raw.githubusercontent.com/Bytestay/unfold-mcp/main/docs/demo.png)
+
 Give your AI agent the content of PDF, Word (DOCX), PowerPoint (PPTX) and Excel (XLSX) documents as Markdown, from a URL or a local file.
 
 The server is open source (MIT). It calls the [Unfold API](https://unfold.bytestay.pt), which is paid, with a free plan.
